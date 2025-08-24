@@ -157,22 +157,3 @@ Enable debug logging in the browser console for detailed transaction information
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## ⚠️ Disclaimer
-
-This software is for educational and demonstration purposes. Use at your own risk. The authors are not responsible for any financial losses incurred through the use of this software.
-
-## 📞 Support
-
-For support and questions:
-- Create an issue in the repository
-- Check the documentation
-- Review the code comments
-
----
-
-**Built with ❤️ for the DeFi community**
